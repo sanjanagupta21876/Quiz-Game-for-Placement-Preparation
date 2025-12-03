@@ -1,0 +1,1 @@
+A clean and modular Python project showcasing real-world problem-solving with well-structured code, organized modules, and easy execution. Designed for clarity, scalability, and user-friendly interaction, making it ideal for learning, portfolio building, and practical application.
